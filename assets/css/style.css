@@ -10,8 +10,15 @@
   --akij-green: #FF4DA6;             /* Kept for success / authorized */
   --akij-light: #FFF5F9;             /* Very soft pink tint instead of cool gray */
   --akij-white: #ffffff;
+  --akij-font-white: #FFFFFF;
+  --akij-faq:#F9FAFB;
+  --stats-label-color:#374151;
   --slider-bg:#f079b5;
+  --testimonial-footer:#E5E7EB;
   --akij-background:#FF2E7E;
+  --testimonials-stars:#F59E0B;
+  --stats-subtitle:#4B5563;
+  --avatar-navy:#1E293B;
 
   /* Main Brand Color from Logo */
   --galleria-brand: #E6007E;         /* Primary Galleria Pink */
@@ -43,6 +50,8 @@
   --brand-pink: #E6007E;
   --brand-pink-dark: #B0005A;
   --brand-pink-light: #FF4DA6;
+  --tab-color:#010717;
+  --stats-section-color:#111827;
   --brand-menu-bg: #1A0A14;          /* Dark pinkish black for nav */
 }
 /* Header Base */
@@ -270,7 +279,7 @@ header nav .dropdown > button:hover {
 }
 .icon-tabler-eye,
 .icon-tabler-heart {
-  stroke: var(--icon-tabler-color);
+  stroke: var(--brand-pink-light);
 }
 
 /* Active thumbnail highlight */
@@ -306,7 +315,7 @@ header nav .dropdown > button:hover {
 /* single product tabs */
 .tab {
   padding: 0.5rem 1rem;
-  color: #010717;
+  color: var(--tab-color);
   border-bottom-width: 2px;
   border-color: transparent;
   font-size: 1rem;
@@ -365,8 +374,8 @@ header nav .dropdown > button:hover {
 }
 
 .heartIcon{
-  background-color: var(--akij-light) !important;
-  color: var(--akij-navy) !important;
+  background-color: transparent !important;
+  color: var(--akij-background) !important;
 }
 .category-tab {
   transition: all 0.3s ease;
@@ -406,7 +415,7 @@ header nav .dropdown > button:hover {
 #mobileNav .MobileMenu .nav-link:visited,
 #mobileNav .MobileMenu .nav-link:hover,
 #mobileNav .MobileMenu .nav-link:active {
-    color: #000 !important;
+    color: var(--akij-navy) !important;
 }
 
 .animation-section{
@@ -415,7 +424,7 @@ header nav .dropdown > button:hover {
 .stats-section {
     width: 100%;
     background-color: var(--akij-white);
-    color: #111827;
+    color: var(--stats-section-color);
     padding: 64px 16px;
     position: relative;
     overflow: hidden;
@@ -474,7 +483,7 @@ header nav .dropdown > button:hover {
     font-size: 28px;
     line-height: 1.2;
     font-weight: 800;
-    color: #111827;
+    color:var(--stats-section-color);
     margin: 0 0 10px 0;
   }
 
@@ -485,7 +494,7 @@ header nav .dropdown > button:hover {
   }
 
   .stats-subtitle {
-    color: #4B5563;
+    color: var(--stats-subtitle);
     font-size: 15px;
     margin: 0;
   }
@@ -509,7 +518,7 @@ header nav .dropdown > button:hover {
   }
 
   .stat-card {
-    background-color: #FFFFFF;
+    background-color: var(--akij-font-white);
     border: 1px solid rgba(255, 46, 126, 0.16);
     border-radius: 16px;
     padding: 24px;
@@ -539,7 +548,7 @@ header nav .dropdown > button:hover {
   }
 
   .stat-label {
-    color: #374151;
+    color: var(--stats-label-color);
     font-size: 12px;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -549,7 +558,7 @@ header nav .dropdown > button:hover {
 
 
   .testimonials-section {
-  background-color: #F9FAFB;
+  background-color: var(--akij-faq);
   padding: 64px 16px;
 }
 
@@ -587,7 +596,7 @@ header nav .dropdown > button:hover {
   font-size: 28px;
   line-height: 1.2;
   font-weight: 800;
-  color: #111827;
+  color:var(--stats-section-color);
   margin: 0 0 12px 0;
 }
 
@@ -598,14 +607,14 @@ header nav .dropdown > button:hover {
 }
 
 .testimonials-stars {
-  color: #F59E0B;
+  color: var(--testimonials-stars);
 }
 
 .testimonial-card {
-  background-color: #FFFFFF;
+  background-color: var(--akij-white);
   padding: 24px;
   border-radius: 16px;
-  border: 1px solid #E5E7EB;
+  border: 1px solid var(--testimonial-footer);
   box-shadow: 0 4px 14px rgba(17, 24, 39, 0.04);
   display: flex;
   flex-direction: column;
@@ -622,7 +631,7 @@ header nav .dropdown > button:hover {
 .testimonial-quote {
   font-size: 14px;
   line-height: 1.65;
-  color: #4B5563;
+  color: var(--stats-subtitle);
   flex: 1 1 auto;
   margin: 0;
 }
@@ -633,7 +642,7 @@ header nav .dropdown > button:hover {
   gap: 12px;
   margin-top: 24px;
   padding-top: 20px;
-  border-top: 1px solid #E5E7EB;
+  border-top: 1px solid var(--testimonial-footer);
 }
 
 .testimonial-avatar {
@@ -641,7 +650,7 @@ header nav .dropdown > button:hover {
   width: 40px;
   flex-shrink: 0;
   border-radius: 9999px;
-  color: #FFFFFF;
+  color: var(--akij-font-white);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -650,7 +659,7 @@ header nav .dropdown > button:hover {
 }
 
 .avatar-navy {
-  background-color: #1E293B;
+  background-color: var(--avatar-navy);
 }
 
 .avatar-pink {
@@ -658,7 +667,7 @@ header nav .dropdown > button:hover {
 }
 
 .avatar-gold {
-  background-color: #D97706;
+  background-color:var(--bg-green-700-hover-color);
 }
 
 .verified-icon {
@@ -668,7 +677,7 @@ header nav .dropdown > button:hover {
 
 /* ---------- 3. QUICK FAQ STYLES ---------- */
 .faq-section {
-  background-color: #FFFFFF;
+  background-color:var(--akij-white);
 }
 
 .faq-badge {
@@ -677,7 +686,7 @@ header nav .dropdown > button:hover {
 }
 
 .faq-heading {
-  color: #111827;
+  color: var(--stats-section-color);
 }
 
 .faq-list > .faq-item + .faq-item {
@@ -685,14 +694,14 @@ header nav .dropdown > button:hover {
 }
 
 .faq-item {
-  background-color: #F9FAFB;
-  border: 1px solid #E5E7EB;
+  background-color: var(--akij-faq);
+  border: 1px solid var(--testimonial-footer);
   border-radius: 16px;
   transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
 }
 
 .faq-item[open] {
-  background-color: #FFFFFF;
+  background-color: var(--akij-white);
   border-color: rgba(255, 46, 126, 0.35);
   box-shadow: 0 8px 20px rgba(17, 24, 39, 0.05);
 }
@@ -707,14 +716,14 @@ header nav .dropdown > button:hover {
 }
 
 .faq-answer {
-  border-top: 1px solid #F3F4F6;
+  border-top: 1px solid var(--akij-white);
   padding-top: 14px;
 }
 
 /* ---------- 4. FINAL CTA BAND STYLES ---------- */
 /* ---------- 4. FINAL CTA BAND (COMPACT ROUNDED SHAPE) ---------- */
 .cta-section {
-  background-color: #FFFFFF;
+  background-color: var(--akij-white);
   padding: 20px 0 44px 0;
 }
 
@@ -726,7 +735,7 @@ header nav .dropdown > button:hover {
 
 .cta-box {
   background-color: #111111;
-  color: #FFFFFF;
+  color: var(--akij-font-white);
   border-radius: 20px;
   padding: 24px 22px;
   box-shadow: 0 12px 28px rgba(17, 17, 17, 0.12);
@@ -754,7 +763,7 @@ header nav .dropdown > button:hover {
   font-size: 20px;
   line-height: 1.3;
   font-weight: 700;
-  color: #FFFFFF;
+  color: var(--akij-font-white);
   margin: 0 0 4px 0;
 }
 
@@ -791,7 +800,7 @@ header nav .dropdown > button:hover {
   align-items: center;
   gap: 6px;
   background-color: var(--akij-background);
-  color: #FFFFFF;
+  color: var(--akij-font-white);
   font-weight: 600;
   font-size: 13px;
   padding: 9px 16px;
@@ -802,7 +811,7 @@ header nav .dropdown > button:hover {
 }
 
 .cta-btn-primary:hover {
-  background-color: #E0246C;
+  background-color: var(--akij-background);
   transform: translateY(-1px);
 }
 
@@ -811,7 +820,7 @@ header nav .dropdown > button:hover {
   align-items: center;
   gap: 6px;
   background-color: transparent;
-  color: #FFFFFF;
+  color: var(--akij-green);
   border: 1px solid rgba(255, 255, 255, 0.3);
   font-weight: 600;
   font-size: 13px;
@@ -823,9 +832,9 @@ header nav .dropdown > button:hover {
 }
 
 .cta-btn-secondary:hover {
-  background-color: #FFFFFF;
-  color: #111111;
+  color: var(--akij-background);
 }
+
 @media (max-width: 991px) {
     ul.navbar-nav.lg\:flex .nav-item .nav-link {
         color: #000 !important;
@@ -969,4 +978,41 @@ header nav .dropdown > button:hover {
     display: block !important;
   }
 
+}
+/* 1. Turn off Horizontal Overflow for the entire page */
+html, body {
+  overflow-x: hidden !important; /* Will stop scrolling to the right */
+  width: 100%;
+  position: relative;
+}
+
+
+
+/*  Modal Responsiveness (There will be no gaps and the padding will work properly.) */
+@media (max-width: 576px) {
+  .modal-dialog {
+    margin: 0 !important; /* There will be no gaps from the edges. */
+    max-width: 100% !important;
+    height: 100vh !important; /* Will cover the full screen */
+    display: flex;
+    align-items: center; /*The modal will be in the middle. */
+  }
+  
+  .modal-content {
+    padding: 1.5rem !important; /* Inner padding confirmed */
+    border-radius: 0 !important; /* There will be no radius on mobile. */
+    min-height: 100vh !important; /* Full height */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: none !important;
+  }
+
+  /* Adjust input field margins */
+  .modal-body .mb-3, .modal-body .mb-5 {
+    margin-bottom: 1rem !important;
+  }
+}
+.fa-location-dot,.fa-whatsapp{
+  color:var(--akij-gold) !important;
 }

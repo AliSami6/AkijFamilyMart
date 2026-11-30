@@ -45,7 +45,7 @@
           <div class="container mx-auto px-4">
             <div class="flex flex-wrap items-center justify-between p-2">
               <!-- Left Side -->
-              <div class="w-full md:w-1/2">
+              <div class="leftrows w-full md:w-1/2">
                 <div
                   class="flex items-center justify-center lg:justify-start gap-4">
                   <span class="flex items-center gap-1">
@@ -65,7 +65,7 @@
               </div>
 
               <!-- Right Side -->
-              <div class="hidden lg:flex w-1/2 justify-end items-center gap-2">
+              <div class="rightrows lg:flex w-1/2 justify-end items-center gap-2">
                 <a
                   href="#"
                   class="flex items-center gap-2 hover:text-brand-gold transition-colors">
@@ -476,23 +476,23 @@
                     </li>
 
                     <li class="nav-item">
-                      <a class="nav-link" href="#categories">Categories</a>
+                      <a class="nav-link" href="category.html">Categories</a>
                     </li>
 
                     <li class="nav-item">
-                      <a class="nav-link" href="#brands">Our Brands</a>
+                      <a class="nav-link" href="brand.html">Our Brands</a>
                     </li>
 
                     <li class="nav-item">
-                      <a class="nav-link" href="#collections">Collections</a>
+                      <a class="nav-link" href="collections.html">Collections</a>
                     </li>
 
                     <li class="nav-item">
-                      <a class="nav-link" href="#why-akij">Why Akij Galleria</a>
+                      <a class="nav-link" href="why-akij.html">Why Akij Galleria</a>
                     </li>
 
                     <li class="nav-item">
-                      <a class="nav-link" href="#contact">Contact Us</a>
+                      <a class="nav-link" href="contact.html">Contact Us</a>
                     </li>
                   </ul>
                 </div>
@@ -1548,10 +1548,10 @@
 
                           <a
                             href="#"
-                            class="btn inline-flex items-center gap-x-2 px-0 h-10 w-10 justify-center bg-white text-gray-800 border-gray-300 border disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-gray-700 hover:border-gray-700 active:bg-gray-700 active:border-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-300">
+                            class="btn inline-flex items-center gap-x-2 px-0 h-10 w-10 justify-center bg-white text-gray-800 border-gray-300 border disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-gray hover:border-gray-700 active:bg-gray-700 active:border-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-300">
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
-                              class="icon icon-tabler icon-tabler-heart heartIcon"
+                              class="icon icon-tabler icon-tabler-heart heartIcon heartIconLg"
                               width="20"
                               height="20"
                               viewBox="0 0 24 24"
@@ -1804,47 +1804,56 @@
                   id="additional-info-content"
                   role="tabpanel"
                   aria-labelledby="additional-info-tab"
-                  class="tab-content hidden">
-                  <p>Additional information about the product.</p>
-                  <div class="flex flex-col space-y-8">
+                  class="tab-content hidden indent-4 md:indent-8"
+                >
+                 
+                  <p class="text-base sm:text-sm lg:text-lg text-gray-800 mb-4 md:mb-6">
+                    Additional information about the product.
+                  </p>
+
+               
+                  <div class="flex flex-col">
+
+                    <!-- Colors Section -->
                     <div>
-                      <h3 class="text-lg font-semibold mb-2">Colors</h3>
-                      <p class="text-base text-gray-700">
+                    
+                      <h3 class="text-md sm:text-sm font-semibold text-gray-800 mt-2 md:mt-6 lg:mt-3 mb-3 md:mb-4">
+                        Colors
+                      </h3>
+                 
+                      <p class="text-sm sm:text-base lg:text-lg text-gray-700 leading-relaxed">
                         Available colors:
-                        <a href="#" class="text-primary hover:underline">Red</a
-                        >,
-                        <a href="#" class="text-primary hover:underline">Blue</a
-                        >,
-                        <a href="#" class="text-primary hover:underline"
-                          >Green</a
-                        >,
-                        <a href="#" class="text-primary hover:underline"
-                          >Black</a
-                        >,
-                        <a href="#" class="text-primary hover:underline"
-                          >White</a
-                        >.
+                        <a href="#" class="text-green-600 hover:underline">Red</a>,
+                        <a href="#" class="text-green-600 hover:underline">Blue</a>,
+                        <a href="#" class="text-green-600 hover:underline">Green</a>,
+                        <a href="#" class="text-green-600 hover:underline">Black</a>,
+                        <a href="#" class="text-green-600 hover:underline">White</a>.
                       </p>
                     </div>
+
+                    <!-- Brand Section -->
                     <div>
-                      <h3 class="text-lg font-semibold mb-2">Brand</h3>
-                      <p class="text-base text-gray-700">
+                      <h3 class="text-base sm:text-lg font-semibold text-gray-800 mt-2 md:mt-6 lg:mt-3 mb-3 md:mb-4">
+                        Brand
+                      </h3>
+                      <p class="text-sm sm:text-base lg:text-lg text-gray-700 leading-relaxed">
                         This t-shirt is made by
-                        <a href="#" class="text-primary hover:underline">Nike</a
-                        >.
+                        <a href="#" class="text-green-600 hover:underline">Nike</a>.
                       </p>
                     </div>
+
+                    <!-- Material & Care Section -->
                     <div>
-                      <h3 class="text-lg font-semibold mb-2">
+                      <h3 class="text-base sm:text-lg font-semibold text-gray-800 mt-2 md:mt-6 lg:mt-3 mb-3 md:mb-4">
                         Material & Care
                       </h3>
-                      <p class="text-base text-gray-700">
+                      <p class="text-sm sm:text-base lg:text-lg text-gray-700 leading-relaxed">
                         Material: 100% Cotton
                         <br />
-                        Care instructions: Machine wash at 40 °C, do not tumble
-                        dry, iron at medium temperature, do not bleach.
+                        Care instructions: Machine wash at 40 °C, do not tumble dry, iron at medium temperature, do not bleach.
                       </p>
                     </div>
+
                   </div>
                 </div>
                 <div
@@ -1958,12 +1967,14 @@
                   class="tab-content hidden">
                   <!-- Reviews List -->
                   <div class="space-y-6">
-                    <h3 class="text-lg font-semibold mb-4">Customer Reviews</h3>
+                    <h3 class="text-md sm:text-base md:text-lg lg:text-lg font-semibold mb-4 text-gray-800">
+                      Customer Reviews
+                    </h3>
                     <div id="reviews-list">
                       <!-- Review 1 -->
                       <div class="py-4">
                         <div class="flex items-center mb-2">
-                          <span class="text-lg font-semibold text-gray-700"
+                          <span class="text-md sm:text-base md:text-lg font-semibold text-gray-700"
                             >John Doe</span
                           >
                           <span class="ml-2 text-primary">★★★★★</span>
@@ -1976,7 +1987,7 @@
                       <!-- Review 2 -->
                       <div class="border-t border-gray-line py-4">
                         <div class="flex items-center mb-2">
-                          <span class="text-lg font-semibold text-gray-700"
+                          <span class="text-md sm:text-base md:text-lg font-semibold text-gray-700"
                             >Jane Smith</span
                           >
                           <span class="ml-2 text-primary">★★★★☆</span>
@@ -1989,7 +2000,7 @@
                       <!-- Review 3 -->
                       <div class="border-t border-gray-line py-4">
                         <div class="flex items-center mb-2">
-                          <span class="text-lg font-semibold text-gray-700"
+                          <span class="text-md sm:text-base md:text-lg font-semibold text-gray-700"
                             >Alice Johnson</span
                           >
                           <span class="ml-2 text-primary">★★★★★</span>
@@ -2004,9 +2015,9 @@
 
                   <!-- Submit Review Form -->
                   <div class="mt-8">
-                    <h3 class="text-lg font-semibold mb-4">Write a Review</h3>
+                    <h3 class="text-md sm:text-base md:text-lg font-semibold mb-4 ">Write a Review</h3>
                     <form id="review-form" class="space-y-4">
-                      <div class="space-y-4 md:flex md:space-x-4 md:space-y-0">
+                      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-2 xl:grid-cols-2 space-y-4 md:flex md:space-x-4 md:space-y-0">
                         <div class="md:flex-1">
                           <label
                             for="review-name"
@@ -5005,7 +5016,7 @@
 
                           <a
                             href="#"
-                            class="btn inline-flex items-center gap-x-2 px-0 h-10 w-10 justify-center bg-white text-gray-800 border-gray-300 border disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-gray-700 hover:border-gray-700 active:bg-gray-700 active:border-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-300">
+                            class="btn inline-flex items-center gap-x-2 px-0 h-10 w-10 justify-center bg-white text-gray-800 border-gray-300 border disabled:opacity-50 disabled:pointer-events-none hover:text-white hover:bg-brand-navy hover:bg-brand-navy active:bg-amber-700 active:bg-brand-navy focus:outline-none focus:bg-brand-navy focus:bg-brand-navy">
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
                               class="icon icon-tabler icon-tabler-heart heartIcon"
