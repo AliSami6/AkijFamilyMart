@@ -45,7 +45,7 @@
           <div class="container mx-auto px-4">
             <div class="flex flex-wrap items-center justify-between p-2">
               <!-- Left Side -->
-              <div class="w-full md:w-1/2">
+              <div class="leftrows w-full md:w-1/2">
                 <div
                   class="flex items-center justify-center lg:justify-start gap-4">
                   <span class="flex items-center gap-1">
@@ -65,7 +65,7 @@
               </div>
 
               <!-- Right Side -->
-              <div class="hidden lg:flex w-1/2 justify-end items-center gap-2">
+              <div class="rightrows lg:flex w-1/2 justify-end items-center gap-2">
                 <a
                   href="#"
                   class="flex items-center gap-2 hover:text-brand-gold transition-colors">
@@ -272,11 +272,11 @@
               tabindex="-1"
               id="navbar-default">
               <div class="offcanvas-header pb-1">
-                <a href="./index.html"
-                  ><img
-                    src="./assets/images/logo/akijgalleria.png"
-                    alt="TailwindCSS eCommerce HTML Template"
-                /></a>
+                <a href="./index.html">
+                  <img
+                    src="./assets/images/logo/akijgalleria.png" class="w-1/4"
+                    alt="TailwindCSS eCommerce HTML Template"/>
+                </a>
                 <button
                   type="button"
                   class="btn-close"
@@ -1220,13 +1220,16 @@
       <section class="max-w-7xl mx-auto px-4 my-2">
           
           <!-- Section Title & Subtitle -->
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+          <div class="sectionTitleArea flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
             <div class="flex items-center justify-between mb-2">
               <div>
-                <h2 class="text-xl sm:text-2xl font-bold text-navy">Featured Collections & Deals</h2>
-                <p class="text-xs sm:text-sm text-gray-500">Explore handpicked offers, daily needs & category discounts</p>
+                <h2 class="SectionTitleHeader text-lg sm:text-xl lg:text-2xl font-bold text-navy leading-snug">
+                  Featured Collections & Deals
+                </h2>
+                <p class="SectionContent text-xs sm:text-sm text-gray-500 leading-relaxed mt-1">
+                  Explore handpicked offers, daily needs & category discounts
+                </p>
               </div>
-                      
             </div>
           </div>
           <div
@@ -1353,43 +1356,46 @@
     
         <!-- Section Header & Filter Controls -->
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-gray-200">
-            <div>
-                <h2 class="text-2xl font-extrabold text-navy">Curated Product Collections</h2>
-                <p class="text-xs text-gray-500">Pick from top brands, fresh stock, and exclusive bundle deals</p>
-            </div>
+          <!-- Title and Subtitle Area -->
+          <div class="flex-shrink-0 sectionTitleArea">
+              <h2 class="SectionTitleHeader text-lg sm:text-xl lg:text-2xl font-bold text-navy leading-snug font-extrabold text-navy leading-tight">
+                  Curated Product Collections
+              </h2>
+              <p class="SectionContent text-xs sm:text-sm text-gray-500 mt-1">
+                  Pick from top brands, fresh stock, and exclusive bundle deals
+              </p>
+          </div>
 
-            <!-- Interactive Category Filter Tabs -->
-            <div class="flex items-center gap-2.5 overflow-x-auto no-scrollbar py-1.5 px-2">
+          <div class="filterCategory flex items-center gap-2.5 overflow-x-auto no-scrollbar py-1.5 w-full md:w-auto mt-2 md:mt-0">
               <button onclick="filterCategory('all')" id="tab-all" 
-                  class="category-tab active-tab bg-navy text-dark border border-navy px-5 py-2.5 rounded-full text-xs font-semibold whitespace-nowrap transition shadow-sm">
+                  class="category-tab active-tab bg-white text-gray-700 border border-navy px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition shadow-sm">
                   All Items
               </button>
               <button onclick="filterCategory('grocery')" id="tab-grocery" 
-                  class="category-tab bg-white text-gray-700 hover:bg-gray-100 border border-gray-200 px-5 py-2.5 rounded-full text-xs font-semibold whitespace-nowrap transition">
-                   Grocery & Oils
+                  class="category-tab bg-white text-gray-700 hover:bg-gray-100 border border-gray-200 px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition">
+                  Grocery & Oils
               </button>
               <button onclick="filterCategory('household')" id="tab-household" 
-                  class="category-tab bg-white text-gray-700 hover:bg-gray-100 border border-gray-200 px-5 py-2.5 rounded-full text-xs font-semibold whitespace-nowrap transition">
+                  class="category-tab bg-white text-gray-700 hover:bg-gray-100 border border-gray-200 px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition">
                   Household & Cleaners
               </button>
               <button onclick="filterCategory('womens')" id="tab-womens" 
-                  class="category-tab bg-white text-gray-700 hover:bg-gray-100 border border-gray-200 px-5 py-2.5 rounded-full text-xs font-semibold whitespace-nowrap transition">
+                  class="category-tab bg-white text-gray-700 hover:bg-gray-100 border border-gray-200 px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition">
                   Women's Care
               </button>
               <button onclick="filterCategory('brands')" id="tab-brands" 
-                  class="category-tab bg-white text-gray-700 hover:bg-gray-100 border border-gray-200 px-5 py-2.5 rounded-full text-xs font-semibold whitespace-nowrap transition">
-                   Our Exclusive Brands
+                  class="category-tab bg-white text-gray-700 hover:bg-gray-100 border border-gray-200 px-5 py-2 rounded-full text-xs font-semibold whitespace-nowrap transition">
+                  Our Exclusive Brands
               </button>
-              
-            </div>
+          </div>
         </div>
 
         <!-- Sorting & Result Summary -->
         <div class="flex items-center justify-between text-xs text-gray-500 my-4">
             <span id="productCountText" class="m-2">Showing 10 Products</span>
             <div class="flex items-center gap-2">
-                <label for="sortSelect" class="font-medium text-gray-600  m-4">Sort By:</label>
-                <select id="sortSelect" onchange="sortProducts()" class="bg-white border border-gray-200 rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:border-navy">
+                <label for="sortSelect" class="font-medium text-gray-600 lg:text-base  md:m-4 sortSelect">Sort By:</label>
+                <select id="sortSelect" onchange="sortProducts()" class="sortSelect bg-white border border-gray-200 rounded-lg px-2.5 py-1.5 text-xs focus:outline-none focus:border-navy">
                     <option value="default">Default</option>
                     <option value="price-low">Price: Low to High</option>
                     <option value="price-high">Price: High to Low</option>
@@ -1397,6 +1403,8 @@
                 </select>
             </div>
         </div>
+
+    
 
         <!-- PRODUCT GRID -->
         <div id="gridContainer" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
