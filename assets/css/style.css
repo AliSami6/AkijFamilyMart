@@ -989,30 +989,7 @@ html, body {
 
 
 /*  Modal Responsiveness (There will be no gaps and the padding will work properly.) */
-@media (max-width: 576px) {
-  .modal-dialog {
-    margin: 0 !important; /* There will be no gaps from the edges. */
-    max-width: 100% !important;
-    height: 100vh !important; /* Will cover the full screen */
-    display: flex;
-    align-items: center; /*The modal will be in the middle. */
-  }
-  
-  .modal-content {
-    padding: 1.5rem !important; /* Inner padding confirmed */
-    border-radius: 0 !important; /* There will be no radius on mobile. */
-    min-height: 100vh !important; /* Full height */
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    border: none !important;
-  }
 
-  /* Adjust input field margins */
-  .modal-body .mb-3, .modal-body .mb-5 {
-    margin-bottom: 1rem !important;
-  }
-}
 .fa-location-dot,.fa-whatsapp{
   color:var(--akij-gold) !important;
 }
