@@ -989,7 +989,43 @@ html, body {
 
 
 /*  Modal Responsiveness (There will be no gaps and the padding will work properly.) */
+@media (max-width: 576px) {
+  #quickViewModal .modal-dialog {
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    height: 100dvh !important;
+    display: block !important;
+  }
 
+  #quickViewModal .modal-content {
+    padding: 1rem !important;
+    border-radius: 0 !important;
+    min-height: 100dvh !important;
+    max-height: 100dvh !important;
+    overflow-y: auto !important;
+    border: none !important;
+  }
+
+  #quickViewModal .modal-body {
+    padding: 0.5rem !important;
+  }
+
+  /* Chobi jeno upore kete na jay */
+  #quickViewModal .productModal img,
+  #quickViewModal .zoom img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 260px;
+    object-fit: contain;
+    display: block;
+  }
+
+  #quickViewModal .modal-body .mb-3,
+  #quickViewModal .modal-body .mb-5 {
+    margin-bottom: 1rem !important;
+  }
+}
 .fa-location-dot,.fa-whatsapp{
   color:var(--akij-gold) !important;
 }
