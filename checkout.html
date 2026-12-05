@@ -1192,298 +1192,300 @@
     </div>
     <main class="bg-white">
       <!-- Breadcrumbs -->
+    
+
       <section id="breadcrumbs" class="pt-6 bg-gray-50">
         <div class="container mx-auto px-6 py-3">
           <ol class="inline-flex items-center space-x-1 md:space-x-2">
             <li class="inline-flex items-center">
-              <a href="index.html" class="text-green-600 hover:text-green-700 transition inline-flex items-center text-sm">
-                <i class="fa-solid fa-house text-xs mr-1.5"></i>
+              <a
+                href="index.html"
+                class="block text-green-600 transition flex items-center text-dark">
+                <i class="fa-solid fa-house text-xs mr-1"></i>
                 Home
               </a>
             </li>
-            <li aria-current="page">
-              <div class="flex items-center text-green-600 text-sm">
-                <i class="fa-solid fa-chevron-right text-[10px] mx-1.5 text-slate-400"></i>
-                <span class="text-brand-navy font-bold">Checkout</span>
+            <li>
+              <div class="flex items-center">
+                <i
+                  class="fa-solid fa-chevron-right text-[10px] mx-1 text-slate-400 block text-green-600 mr-1"></i>
+                <a
+                  href="#"
+                  class="hover:text-brand-navy transition block text-green-600"
+                  >Checkout</a
+                >
               </div>
             </li>
+          
           </ol>
         </div>
       </section>
 
       <!-- Checkout Section -->
    
-<section id="checkout-page" class="py-10 md:py-14 bg-white">
-  <div class="container mx-auto px-4 lg:px-6">
+      <section id="checkout-page" class="py-10 md:py-14 bg-white">
+        <div class="container mx-auto px-4 lg:px-6">
 
-    <!-- Page Title -->
-    <div class="text-center mb-10 md:mb-12">
-      <h1 class="text-3xl md:text-4xl font-bold text-brand-navy mb-3">
-        Checkout
-      </h1>
-      <p class="text-gray-600 max-w-2xl mx-auto text-sm md:text-base mb-3">
-        Complete your billing and shipping details below to review your order summary and confirm your order.
-      </p>
-    </div>
-
-    <form id="checkoutForm" action="#" method="POST" >
-      <div class="flex flex-wrap md:flex-nowrap md:gap-8 lg:gap-10">
-
-        <!-- ================= LEFT SIDE ================= -->
-        <div class="w-full md:w-5/12 mb-8 md:mb-0 space-y-6">
-
-          <!-- Coupon Box -->
-          <div class="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6">
-            <!-- Have Coupon Checkbox -->
-            <label class="inline-flex items-center gap-3 cursor-pointer select-none mb-4">
-              <input 
-                type="checkbox" 
-                id="have-coupon" 
-                class="w-4 h-4 rounded border-gray-300 text-brand-navy focus:ring-brand-navy/30">
-              <span class="text-sm font-medium text-gray-800">Have a coupon code?</span>
-            </label>
-
-            <!-- Coupon Input (hidden by default) -->
-            <div id="couponBox" class="hidden space-y-3">
-              <div>
-                <label for="coupon" class="block text-sm font-medium text-gray-700 mb-1.5">
-                  Coupon Code
-                </label>
-                <div class="flex gap-3">
-                  <input 
-                    type="text" 
-                    id="coupon" 
-                    name="coupon"
-                    class="flex-1 border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                           focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                    placeholder="Enter coupon code">
-                  
-                  <button 
-                    type="button"
-                    id="applyCouponBtn"
-                    class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-navy text-white text-sm font-semibold 
-                           rounded-lg hover:bg-opacity-90 active:scale-[0.98] transition-all duration-200 shadow-sm hover:shadow">
-                    <i class="fa-solid fa-tag text-xs"></i>
-                    Apply
-                  </button>
-                </div>
-              </div>
-            </div>
+          <!-- Page Title -->
+          <div class="text-center mb-10 md:mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold text-brand-navy mb-3">
+              Checkout
+            </h1>
+            <p class="text-gray-600 max-w-2xl mx-auto text-sm md:text-base mb-3">
+              Complete your billing and shipping details below to review your order summary and confirm your order.
+            </p>
           </div>
 
-          <!-- Billing Details Card -->
-          <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 md:p-8">
-            <h2 class="text-xl font-bold text-brand-navy mb-6">Billing Details</h2>
+          <form id="checkoutForm" action="#" method="POST" >
+            <div class="flex flex-wrap md:flex-nowrap md:gap-8 lg:gap-10">
 
-            <div class="space-y-5">
-              <!-- Full Name -->
-              <div>
-                <label for="billing-name" class="block text-sm font-medium text-gray-700 mb-1.5">
-                  Full Name <span class="text-red-500">*</span>
-                </label>
-                <input type="text" id="billing-name" name="billing_name" required
-                  class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                         focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                  placeholder="Your full name">
-              </div>
+              <!-- ================= LEFT SIDE ================= -->
+              <div class="w-full md:w-5/12 mb-8 md:mb-0 space-y-6">
 
-              <!-- Email & Phone -->
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-5 py-3">
-                <div>
-                  <label for="billing-email" class="block text-sm font-medium text-gray-700 mb-1.5">
-                    Email <span class="text-red-500">*</span>
+                <!-- Coupon Box -->
+                <div class="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6">
+                  <!-- Have Coupon Checkbox -->
+                  <label class="inline-flex items-center gap-3 cursor-pointer select-none mb-4">
+                    <input 
+                      type="checkbox" 
+                      id="have-coupon" 
+                      class="w-4 h-4 rounded border-gray-300 text-black focus:ring-black/30 checked:bg-black checked:border-black">
+                    <span class="text-sm font-medium text-gray-800">Have a coupon code?</span>
                   </label>
-                  <input type="email" id="billing-email" name="billing_email" required
-                    class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                           focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                    placeholder="you@example.com">
-                </div>
 
-                <div>
-                  <label for="billing-phone" class="block text-sm font-medium text-gray-700 mb-1.5">
-                    Phone Number <span class="text-red-500">*</span>
-                  </label>
-                  <input type="tel" id="billing-phone" name="billing_phone" required
-                    class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                           focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                    placeholder="01XXXXXXXXX">
-                </div>
-              </div>
-
-              <!-- Address -->
-              <div class="py-3">
-                <label for="billing-address" class="block text-sm font-medium text-gray-700 mb-1.5">
-                  Address <span class="text-red-500">*</span>
-                </label>
-                <input type="text" id="billing-address" name="billing_address" required
-                  class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                         focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                  placeholder="House, road, area">
-              </div>
-
-              <!-- City, State & ZIP -->
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 py-3">
-                <div>
-                  <label for="billing-city" class="block text-sm font-medium text-gray-700 mb-1.5">
-                    City <span class="text-red-500">*</span>
-                  </label>
-                  <input type="text" id="billing-city" name="billing_city" required
-                    class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                           focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                    placeholder="Dhaka">
-                </div>
-
-                <div>
-                  <label for="billing-state" class="block text-sm font-medium text-gray-700 mb-1.5">
-                    State / Division <span class="text-red-500">*</span>
-                  </label>
-                  <input type="text" id="billing-state" name="billing_state" required
-                    class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                           focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                    placeholder="Dhaka Division">
-                </div>
-
-                <div>
-                  <label for="billing-zip" class="block text-sm font-medium text-gray-700 mb-1.5">
-                    ZIP Code <span class="text-red-500">*</span>
-                  </label>
-                  <input type="text" id="billing-zip" name="billing_zip" required
-                    class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                           focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                    placeholder="1216">
-                </div>
-              </div>
-
-              <!-- Ship to different address -->
-              <div class="pt-2">
-                <label class="inline-flex items-center gap-2.5 cursor-pointer select-none py-3">
-                  <input type="checkbox" id="different-address" name="different_address"
-                    class="w-4 h-4 rounded border-gray-300 text-brand-navy focus:ring-brand-navy/30  mr-1">
-                  <span class="text-sm font-medium text-gray-700">Ship to a different address?</span>
-                </label>
-              </div>
-
-              <!-- Conditional Shipping Address -->
-              <div id="shippingAddressBox" class="hidden bg-gray-50 border border-gray-200 rounded-xl p-5 space-y-4">
-                <h3 class="text-base font-bold text-brand-navy">Shipping Address</h3>
-                
-                <div>
-                  <label for="shipping-address" class="block text-sm font-medium text-gray-700 mb-1.5">
-                    Shipping Address
-                  </label>
-                  <input type="text" id="shipping-address" name="shipping_address"
-                    class="w-full bg-white border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                           focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                    placeholder="Delivery street address">
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
-                    <label for="shipping-city" class="block text-sm font-medium text-gray-700 mb-1.5">
-                      City
-                    </label>
-                    <input type="text" id="shipping-city" name="shipping_city"
-                      class="w-full bg-white border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                             focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                      placeholder="City">
+                  <!-- Coupon Input (hidden by default) -->
+                  <div id="couponBox" class="hidden space-y-3">
+                    <div>
+                      <label for="coupon" class="block text-sm font-medium text-gray-700 mb-1.5">
+                        Coupon Code
+                      </label>
+                      <div class="flex gap-3">
+                        <input 
+                          type="text" 
+                          id="coupon" 
+                          name="coupon"
+                          class="flex-1 border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                          placeholder="Enter coupon code">
+                        
+                        <button 
+                          type="button"
+                          id="applyCouponBtn"
+                          class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-navy text-white text-sm font-semibold rounded-lg hover:bg-opacity-90 active:scale-[0.98] transition-all duration-200 shadow-sm hover:shadow">
+                          <i class="fa-solid fa-tag text-xs"></i>
+                          Apply
+                        </button>
+                      </div>
+                    </div>
                   </div>
-                  <div>
-                    <label for="shipping-zip" class="block text-sm font-medium text-gray-700 mb-1.5">
-                      ZIP Code
-                    </label>
-                    <input type="text" id="shipping-zip" name="shipping_zip"
-                      class="w-full bg-white border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 
-                             focus:ring-2 focus:ring-brand-navy/20 focus:border-brand-navy outline-none transition"
-                      placeholder="ZIP Code">
+                </div>
+
+                <!-- Billing Details Card -->
+                <div class="bg-white rounded-xl border border-gray-200 shadow-sm p-6 md:p-8">
+                  <h2 class="text-xl font-bold text-brand-navy mb-6">Billing Details</h2>
+
+                  <div class="space-y-5">
+                    <!-- Full Name -->
+                    <div>
+                      <label for="billing-name" class="block text-sm font-medium text-gray-700 mb-1.5">
+                        Full Name <span class="text-red-500">*</span>
+                      </label>
+                      <input type="text" id="billing-name" name="billing_name" required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                        placeholder="Your full name">
+                    </div>
+
+                    <!-- Email & Phone -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5 py-3">
+                      <div>
+                        <label for="billing-email" class="block text-sm font-medium text-gray-700 mb-1.5">
+                          Email <span class="text-red-500">*</span>
+                        </label>
+                        <input type="email" id="billing-email" name="billing_email" required
+                          class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                          placeholder="you@example.com">
+                      </div>
+
+                      <div>
+                        <label for="billing-phone" class="block text-sm font-medium text-gray-700 mb-1.5">
+                          Phone Number <span class="text-red-500">*</span>
+                        </label>
+                        <input type="tel" id="billing-phone" name="billing_phone" required
+                          class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                          placeholder="01XXXXXXXXX">
+                      </div>
+                    </div>
+
+                    <!-- Address -->
+                    <div class="py-3">
+                      <label for="billing-address" class="block text-sm font-medium text-gray-700 mb-1.5">
+                        Address <span class="text-red-500">*</span>
+                      </label>
+                      <input type="text" id="billing-address" name="billing_address" required
+                        class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                        placeholder="House, road, area">
+                    </div>
+
+                    <!-- City, State & ZIP -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 py-3">
+                      <div>
+                        <label for="billing-city" class="block text-sm font-medium text-gray-700 mb-1.5">
+                          City <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="billing-city" name="billing_city" required
+                          class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                          placeholder="Dhaka">
+                      </div>
+
+                      <div>
+                        <label for="billing-state" class="block text-sm font-medium text-gray-700 mb-1.5">
+                          State / Division <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="billing-state" name="billing_state" required
+                          class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                          placeholder="Dhaka Division">
+                      </div>
+
+                      <div>
+                        <label for="billing-zip" class="block text-sm font-medium text-gray-700 mb-1.5">
+                          ZIP Code <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="billing-zip" name="billing_zip" required
+                          class="w-full border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                          placeholder="1216">
+                      </div>
+                    </div>
+
+                    <!-- Ship to different address -->
+                    <div class="pt-2">
+                      <label class="inline-flex items-center gap-2.5 cursor-pointer select-none py-3">
+                        <input type="checkbox" id="different-address" name="different_address"
+                          class="w-4 h-4 rounded border-gray-300 text-black focus:ring-black/30 checked:bg-black checked:border-black  mr-1">
+                        <span class="text-sm font-medium text-gray-700">Ship to a different address?</span>
+                      </label>
+                    </div>
+
+                    <!-- Conditional Shipping Address -->
+                    <div id="shippingAddressBox" class="hidden bg-gray-50 border border-gray-200 rounded-xl p-5 space-y-4">
+                      <h3 class="text-base font-bold text-brand-navy mb-2">Shipping Address</h3>
+                      
+                      <div>
+                      
+                        <input type="text" id="shipping-address" name="shipping_address"
+                          class="w-full bg-white border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                          placeholder="Delivery street address">
+                      </div>
+
+                      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                          <label for="shipping-city" class="block text-sm font-medium text-gray-700 mb-2 mt-2">
+                            City
+                          </label>
+                          <input type="text" id="shipping-city" name="shipping_city"
+                            class="w-full bg-white border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                            placeholder="City">
+                        </div>
+                        <div>
+                          <label for="shipping-zip" class="block text-sm font-medium text-gray-700 mb-2">
+                            ZIP Code
+                          </label>
+                          <input type="text" id="shipping-zip" name="shipping_zip"
+                            class="w-full bg-white border border-gray-300 rounded-lg px-4 py-2.5 text-gray-900 text-black focus:ring-black/30 checked:bg-black checked:border-black outline-none transition"
+                            placeholder="ZIP Code">
+                        </div>
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
+
+              <!-- ================= RIGHT SIDE (Order Summary) ================= -->
+              <div class="w-full md:w-7/12">
+              
+                <div class="bg-gray-50 rounded-xl border border-gray-200 shadow-sm p-6 md:p-8 sticky top-6">
+                  <h2 class="text-xl font-bold text-brand-navy border-b border-gray-200 pb-4 mb-5">
+                    Order Summary
+                  </h2>
+                    <div class="overflow-x-auto border border-gray-200 rounded-lg mb-5">
+                    <table class="w-full text-left border-collapse">
+                      <thead>
+                        <tr class="bg-gray-50 border-b border-gray-200 text-[11px] sm:text-xs font-semibold text-gray-600 uppercase">
+                          <th class="py-2.5 px-3 sm:px-4">Product</th>
+                          <th class="py-2.5 px-3 sm:px-4 text-center">Qty</th>
+                          <th class="py-2.5 px-3 sm:px-4 text-right">Price</th>
+                          <th class="py-2.5 px-3 sm:px-4 text-right">Subtotal</th>
+                        </tr>
+                      </thead>
+                      <tbody class="divide-y divide-gray-200 text-xs sm:text-sm text-gray-800">
+                        <tr>
+                          <td class="py-3 px-3 sm:px-4 font-medium">Green Tea Box (100 Bags)</td>
+                          <td class="py-3 px-3 sm:px-4 text-center">2</td>
+                          <td class="py-3 px-3 sm:px-4 text-right">৳290</td>
+                          <td class="py-3 px-3 sm:px-4 text-right font-semibold">৳580</td>
+                        </tr>
+                        <tr>
+                          <td class="py-3 px-3 sm:px-4 font-medium">Honey Jar (500g)</td>
+                          <td class="py-3 px-3 sm:px-4 text-center">1</td>
+                          <td class="py-3 px-3 sm:px-4 text-right">৳310</td>
+                          <td class="py-3 px-3 sm:px-4 text-right font-semibold">৳310</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                  <div class="space-y-3.5 text-sm md:text-base mb-6">
+                    <div class="flex justify-between items-center text-gray-700">
+                      <span>Total</span>
+                      <span id="summary-subtotal" class="font-semibold text-gray-900"> ৳ 890.00</span>
+                    </div>
+                    <div class="flex justify-between items-center text-gray-700">
+                      <span>Shipping</span>
+                      <span id="summary-shipping" class="font-semibold text-gray-900"> ৳ 10.00</span>
+                    </div>
+                    <div class="border-t border-gray-200 pt-4 flex justify-between items-center text-base md:text-lg font-bold text-brand-navy">
+                      <span>Grand Total</span>
+                      <span id="summary-total" class="font-semibold text-gray-900"> ৳ 900.00</span>
+                    </div>
+                  </div>
+                  <label class="inline-flex items-center gap-3 cursor-pointer select-none mb-4">
+                    <input 
+                      type="checkbox" 
+                      id="have-payment" 
+                      class="w-4 h-4 rounded border-gray-300 text-black focus:ring-black/30 checked:bg-black checked:border-black">
+                    <span class="text-sm font-medium text-gray-800 text-black focus:ring-black/30 checked:bg-black checked:border-black"> Payment Method </span>
+                  </label>
+                  <div class="space-y-3 mb-6 hidden" id="paymentMethods">
+                    <div class="flex items-center gap-3 payments">
+                      <input type="radio" id="payment-cod" name="payment_method" value="cod" checked
+                        class="w-4 h-4 text-brand-navy border-gray-300 text-black focus:ring-black/30 checked:bg-black checked:border-black">
+                      <label for="payment-cod" class="text-sm font-medium text-gray-700 text-black focus:ring-black/30 checked:bg-black checked:border-black">Cash on Delivery</label>
+                    </div>
+                    <div class="flex items-center gap-3 payments">
+                      <input type="radio" id="payment-card" name="payment_method" value="card"
+                        class="w-4 h-4 text-brand-navy border-gray-300 text-black focus:ring-black/30 checked:bg-black checked:border-black">
+                      <label for="payment-card" class="text-sm font-medium text-gray-700 text-black focus:ring-black/30 checked:bg-black checked:border-black">Credit/Debit Card</label>
+                    </div>
+                    <div class="flex items-center gap-3 payments">
+                      <input type="radio" id="payment-paypal" name="payment_method" value="paypal"
+                        class="w-4 h-4 text-brand-navy border-gray-300 text-black focus:ring-black/30 checked:bg-black checked:border-black">
+                      <label for="payment-paypal" class="text-sm font-medium text-gray-700 text-black focus:ring-black/30 checked:bg-black checked:border-black">PayPal</label>
+                    </div>
+                  </div>
+                  <!-- Confirm Order Button (narrower) -->
+                  <div class="flex justify-center">
+                    <button type="submit"
+                      class="inline-flex items-center justify-center gap-2  px-5 py-4 bg-brand-navy text-white font-semibold rounded-lg border border-brand-navy hover:bg-opacity-90 active:scale-[0.98] transition-all duration-200 cursor-pointer shadow-sm hover:shadow">
+                      <span>Confirm Order</span>
+                      <i class="fa-solid fa-check text-sm"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
             </div>
-          </div>
+          </form>
         </div>
-
-        <!-- ================= RIGHT SIDE (Order Summary) ================= -->
-        <div class="w-full md:w-7/12">
-        
-          <div class="bg-gray-50 rounded-xl border border-gray-200 shadow-sm p-6 md:p-8 sticky top-6">
-            <h2 class="text-xl font-bold text-brand-navy border-b border-gray-200 pb-4 mb-5">
-              Order Summary
-            </h2>
-              <div class="overflow-x-auto border border-gray-200 rounded-lg mb-5">
-              <table class="w-full text-left border-collapse">
-                <thead>
-                  <tr class="bg-gray-50 border-b border-gray-200 text-[11px] sm:text-xs font-semibold text-gray-600 uppercase">
-                    <th class="py-2.5 px-3 sm:px-4">Product</th>
-                    <th class="py-2.5 px-3 sm:px-4 text-center">Qty</th>
-                    <th class="py-2.5 px-3 sm:px-4 text-right">Price</th>
-                    <th class="py-2.5 px-3 sm:px-4 text-right">Subtotal</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-gray-200 text-xs sm:text-sm text-gray-800">
-                  <tr>
-                    <td class="py-3 px-3 sm:px-4 font-medium">Green Tea Box (100 Bags)</td>
-                    <td class="py-3 px-3 sm:px-4 text-center">2</td>
-                    <td class="py-3 px-3 sm:px-4 text-right">৳290</td>
-                    <td class="py-3 px-3 sm:px-4 text-right font-semibold">৳580</td>
-                  </tr>
-                  <tr>
-                    <td class="py-3 px-3 sm:px-4 font-medium">Honey Jar (500g)</td>
-                    <td class="py-3 px-3 sm:px-4 text-center">1</td>
-                    <td class="py-3 px-3 sm:px-4 text-right">৳310</td>
-                    <td class="py-3 px-3 sm:px-4 text-right font-semibold">৳310</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="space-y-3.5 text-sm md:text-base mb-6">
-              <div class="flex justify-between items-center text-gray-700">
-                <span>Total</span>
-                <span id="summary-subtotal" class="font-semibold text-gray-900"> ৳ 890.00</span>
-              </div>
-              <div class="flex justify-between items-center text-gray-700">
-                <span>Shipping</span>
-                <span id="summary-shipping" class="font-semibold text-gray-900"> ৳ 10.00</span>
-              </div>
-              <div class="border-t border-gray-200 pt-4 flex justify-between items-center text-base md:text-lg font-bold text-brand-navy">
-                <span>Grand Total</span>
-                <span id="summary-total" class="font-semibold text-gray-900"> ৳ 900.00</span>
-              </div>
-            </div>
-
-            <!-- Confirm Order Button (narrower) -->
-            <div class="flex justify-center">
-              <button type="submit"
-                class="inline-flex items-center justify-center gap-2  px-5 py-4 bg-brand-navy text-white font-semibold rounded-lg border border-brand-navy hover:bg-opacity-90 active:scale-[0.98] transition-all duration-200 cursor-pointer shadow-sm hover:shadow">
-                <span>Confirm Order</span>
-                <i class="fa-solid fa-check text-sm"></i>
-              </button>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </form>
-  </div>
-</section>
+      </section>
     </main>
 
-<script>
-  document.addEventListener("DOMContentLoaded", () => {
-    const diffAddressCheckbox = document.getElementById("different-address");
-    const shippingBox = document.getElementById("shippingAddressBox");
-    const shippingInputs = shippingBox ? shippingBox.querySelectorAll("input") : [];
-
-    if (diffAddressCheckbox && shippingBox) {
-      diffAddressCheckbox.addEventListener("change", () => {
-        const show = diffAddressCheckbox.checked;
-        shippingBox.classList.toggle("hidden", !show);
-        shippingInputs.forEach((input) => {
-          input.required = show;
-        });
-      });
-    }
-  });
-</script>
     <!-- footer -->
     <footer
       class="bg-gray-lighter pt-10 border-t border-gray-line font-display">
@@ -1861,8 +1863,7 @@
     </footer>
 
     <script>
-      document.getElementById("copyright").textContent =
-        new Date().getFullYear();
+      document.getElementById("copyright").textContent = new Date().getFullYear();
     </script>
 
  
@@ -1906,115 +1907,109 @@
     <script src="./assets/libs/swiper/swiper-bundle.min.js"></script>
     <script src="./assets/js/vendors/swiper.js"></script>
     <script src="./assets/js/vendors/validation.js"></script>
-    <script>
-      // Quantity Counter Logic
-      function incrementQty() {
-        const input = document.getElementById("qty-input");
-        let val = parseInt(input.value);
-        input.value = val + 1;
-      }
 
-      function decrementQty() {
-        const input = document.getElementById("qty-input");
-        let val = parseInt(input.value);
-        if (val > 1) {
-          input.value = val - 1;
-        }
-      }
+<script>
+document.addEventListener("DOMContentLoaded", () => {
 
-      // Tab Switcher Logic
-
-      function switchTab(tabName) {
-        // All available tabs
-        const tabs = [
-          "description",
-          "additional-info",
-          "size-shape",
-          "reviews",
-        ];
-
-        tabs.forEach(function (tab) {
-          // Get tab button
-          const btn = document.getElementById(tab + "-tab");
-
-          // Get tab content
-          const content = document.getElementById(tab + "-content");
-
-          // Hide all content panels
-          if (content) {
-            content.classList.add("hidden");
-          }
-
-          // Reset all tab buttons
-          if (btn) {
-            btn.classList.remove("active");
-            btn.setAttribute("aria-selected", "false");
-          }
-        });
-
-        // Show selected content
-        const activeContent = document.getElementById(tabName + "-content");
-
-        if (activeContent) {
-          activeContent.classList.remove("hidden");
-        }
-
-        // Activate selected button
-        const activeBtn = document.getElementById(tabName + "-tab");
-
-        if (activeBtn) {
-          activeBtn.classList.add("active");
-          activeBtn.setAttribute("aria-selected", "true");
-        }
-      }
-
-      // Attach click events
-      document.addEventListener("DOMContentLoaded", function () {
-        const tabs = [
-          "description",
-          "additional-info",
-          "size-shape",
-          "reviews",
-        ];
-
-        tabs.forEach(function (tab) {
-          const btn = document.getElementById(tab + "-tab");
-
-          if (btn) {
-            btn.addEventListener("click", function () {
-              switchTab(tab);
-            });
-          }
-        });
-      });
-    </script>
-    <script>
-  document.addEventListener("DOMContentLoaded", () => {
-    // Coupon toggle
+    // =================================
+    // 1. COUPON TOGGLE
+    // =================================
     const haveCoupon = document.getElementById("have-coupon");
     const couponBox = document.getElementById("couponBox");
 
     if (haveCoupon && couponBox) {
-      haveCoupon.addEventListener("change", () => {
-        couponBox.classList.toggle("hidden", !haveCoupon.checked);
-      });
+        haveCoupon.addEventListener("change", () => {
+            couponBox.classList.toggle("hidden", !haveCoupon.checked);
+        });
     }
 
-    // Shipping address toggle
+
+    // =================================
+    // 2. SHIPPING ADDRESS TOGGLE
+    // =================================
     const diffAddressCheckbox = document.getElementById("different-address");
     const shippingBox = document.getElementById("shippingAddressBox");
-    const shippingInputs = shippingBox ? shippingBox.querySelectorAll("input") : [];
 
     if (diffAddressCheckbox && shippingBox) {
-      diffAddressCheckbox.addEventListener("change", () => {
-        const show = diffAddressCheckbox.checked;
-        shippingBox.classList.toggle("hidden", !show);
-        shippingInputs.forEach((input) => {
-          input.required = show;
+
+        const shippingInputs = shippingBox.querySelectorAll(
+            "input, select, textarea"
+        );
+
+        diffAddressCheckbox.addEventListener("change", () => {
+
+            const show = diffAddressCheckbox.checked;
+
+            shippingBox.classList.toggle("hidden", !show);
+
+            shippingInputs.forEach((input) => {
+                input.required = show;
+            });
+
         });
-      });
     }
-  });
+
+});
+
+    // =================================
+    // 3. PAYMENT METHOD TOGGLE
+    // =================================
+ 
+document.addEventListener("DOMContentLoaded", () => {
+
+    const paymentCheckbox = document.querySelector("#have-payment");
+    const paymentMethods = document.querySelector("#paymentMethods");
+
+    if (!paymentCheckbox || !paymentMethods) return;
+
+    const paymentInputs = paymentMethods.querySelectorAll(
+        'input[name="payment_method"]'
+    );
+
+    paymentCheckbox.addEventListener("change", function () {
+
+        const show = this.checked;
+
+        paymentMethods.classList.toggle("hidden", !show);
+
+        paymentInputs.forEach(input => {
+            input.required = show;
+        });
+
+    });
+
+});
+// =================================
+// 4. QUANTITY COUNTER
+// =================================
+function incrementQty() {
+
+    const input = document.getElementById("qty-input");
+
+    if (!input) return;
+
+    let val = parseInt(input.value) || 1;
+
+    input.value = val + 1;
+
+    input.dispatchEvent(new Event("change", { bubbles: true }));
+}
+
+
+function decrementQty() {
+
+    const input = document.getElementById("qty-input");
+
+    if (!input) return;
+
+    let val = parseInt(input.value) || 1;
+
+    if (val > 1) {
+        input.value = val - 1;
+        input.dispatchEvent(new Event("change", { bubbles: true }));
+    }
+}
 </script>
+
   </body>
 </html>
